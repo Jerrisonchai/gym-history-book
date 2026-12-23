@@ -10,3 +10,6 @@ Three.js (3D) · Puppeteer (testing / screenshots) · web app under `web/`
 npm install
 npm test
 ```
+
+## Live
+https://gym-history-book.vercel.app
